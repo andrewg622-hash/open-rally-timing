@@ -1,0 +1,11 @@
+# Local configuration and confidential material
+.env
+.env.*
+secrets.h
+secrets.local.h
+*.local.ino
+# Arduino build outputs
+build/
+*.bin
+*.elf
+*.map
